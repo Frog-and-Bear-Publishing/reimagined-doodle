@@ -103,7 +103,7 @@ footer {
 
 
 .footer-links a {
-  display: inline-block !important;
+  /*display: inline-block !important;*/
   padding: 5px 10px;
   font-size: 1.2rem;
   color: darkred;
