@@ -15,7 +15,10 @@ body {
   
 }
 
-
+div {
+ 
+    unicode-bidi: isolate;
+}
 
 .rubik-bubbles-regular {
   font-family: "Rubik Bubbles", system-ui;
