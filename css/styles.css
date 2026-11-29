@@ -16,7 +16,7 @@ body {
 }
 
 div {
- 
+   display:flex;
     unicode-bidi: isolate;
 }
 
