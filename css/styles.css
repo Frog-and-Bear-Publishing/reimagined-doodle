@@ -12,7 +12,7 @@ body {
   font-size: 2rem;
   min-width: 100vw;
   min-height: 100vh;
-  margin: 0;
+  
 }
 
 
@@ -23,43 +23,17 @@ body {
   font-style: normal;
 }
 
-
-.menu {
-  float: left;
-  width: 20%;
-  text-align: center;
-}
-
-.menu a {
-  background-color: #e5e5e5;
-  padding: 8px;
-  margin-top: 7px;
-  display: block;
-  width: 100%;
-  color: black;
-}
-
 main {
 
   flex-grow: 1;
   font-size: 1.2rem;
-  padding: 0 20px;
+  padding: 2rem 2rem;
   font-family: "Rubik Bubbles", system-ui;
   font-weight: 400;
   display: flex;
   align-items: center;
   overflow-y: auto;
 }
-
-.right {
-  background-color: #e5e5e5;
-  float: left;
-  width: 20%;
-  padding: 15px;
-  margin-top: 7px;
-  text-align: center;
-}
-
 
 
 .container {
@@ -76,6 +50,7 @@ main {
   border-radius: 20px;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
+  flex: 1;
 }
 
 .item {
@@ -93,18 +68,18 @@ main {
 }
 
 header {
-  flex-shrink: 0;
+  flex: auto;
   width: 100%;
-  height: calc(100vh/3);
+  /*height: calc(100vh/3);*/
   display: flex;
   
 }
 
 footer {
   margin-bottom: 1em;
-  /* This pushes footer to bottom */
+  /*flex-shrink: 0;*/
+  flex: auto;
   width: 100%;
-  flex-shrink: 0;
   display: flex;
 }
 
@@ -116,7 +91,7 @@ footer {
 
 .site-footer {
   text-align: center;
-  padding: 20px 0;
+  padding: 1.25rem 0;
 }
 
 .site-footer p {
@@ -174,14 +149,9 @@ footer {
 
 }
 
-
-
-
 .header-logo {
   display: flex;
   justify-content: center;
-
-
 }
 
 .luminance {
@@ -210,7 +180,6 @@ footer {
 }
 
 .header-logo a {
-
   background-color: rgba(14, 232, 200, 0.8);
   border-radius: 50px;
 
