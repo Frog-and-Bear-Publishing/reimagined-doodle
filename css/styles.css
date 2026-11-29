@@ -1,10 +1,7 @@
 * {
   box-sizing: border-box;
 }
-div {
-   display:flex;
-    unicode-bidi: isolate;
-}
+
 body {
   font-family: "Rubik Bubbles", sans-serif;
   margin: 0;
@@ -46,9 +43,11 @@ main {
   gap: 3rem;
   margin: 0 30px 0 30px;
   align-items: center;
+  flex:auto;
 }
 
 .container-box {
+  display: flex;
   background-color: rgb(125, 219, 127);
   border-radius: 20px;
   padding: 1rem 1rem;
