@@ -1,7 +1,10 @@
 * {
   box-sizing: border-box;
 }
-
+div {
+   display:flex;
+    unicode-bidi: isolate;
+}
 body {
   font-family: "Rubik Bubbles", sans-serif;
   margin: 0;
@@ -15,10 +18,7 @@ body {
   
 }
 
-div {
-   display:flex;
-    unicode-bidi: isolate;
-}
+
 
 .rubik-bubbles-regular {
   font-family: "Rubik Bubbles", system-ui;
