@@ -12,7 +12,7 @@ body {
   font-size: 2rem;
   min-width: 100%;
   min-height: 100%;
-  flex:auto;
+  
 }
 
 
@@ -31,6 +31,7 @@ main {
   font-family: "Rubik Bubbles", system-ui;
   font-weight: 400;
   display: flex;
+  flex:auto;
   align-items: center;
   /*overflow-y: auto;*/
 }
