@@ -44,7 +44,7 @@ main {
  /* gap: 3rem;*/
   padding: 0 30px 0 30px;
   align-items: center;
-  flex:auto;
+  flex:1;
 }
 
 .container-box {
@@ -54,6 +54,7 @@ main {
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
   flex: 1;
+  flex-wrap:wrap;
 }
 
 .item {
