@@ -334,7 +334,7 @@ header {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 120%;
-    background-position: -60px -80px;
+    background-position: cover;
     text-align: center;
     min-height: calc(100vh/3);
   }
@@ -344,11 +344,8 @@ header {
     mask-image: url("../images/frogandbearpublishing_nobg.png");
     background: rgb(205, 25, 79);
     mask-mode: alpha;
-
-
     width: calc(100vh*1.78*2/9);
     height: calc(100vh*2/9);
-
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
   }
 }
@@ -361,7 +358,7 @@ header {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 120%;
-    background-position: -300px -500px;
+    background-position: cover;
     text-align: center;
     min-height: calc(100vh/3);
   }
@@ -372,7 +369,6 @@ header {
     mask-mode: alpha;
     width: calc(100vh*1.78*2/9);
     height: calc(100vh*2/9);
-
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
   }
 }
@@ -385,7 +381,7 @@ header {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 120%;
-    background-position: -300px -500px;
+    background-position: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
