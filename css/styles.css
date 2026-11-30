@@ -48,7 +48,7 @@ main {
 }
 
 .container-box {
-  
+  display:flex;
   background-color: rgb(125, 219, 127);
   border-radius: 20px;
   padding: 1rem 1rem;
@@ -58,6 +58,7 @@ main {
 }
 
 .item {
+  display:flex;
   text-align: center;
   place-items: center;
   flex: auto;
@@ -109,6 +110,7 @@ footer {
 
 .footer-links a {
   /*display: inline-block !important;*/
+  display:flex;
   padding: 5px 10px;
   font-size: 1.2rem;
   color: darkred;
@@ -225,6 +227,7 @@ header {
 
 .header-links a {
   /*display: inline-block !important;*/
+  display:flex;
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
   padding: 2rem 2rem;
@@ -259,6 +262,7 @@ header {
 
 .subheader-links a {
   display: inline-block !important;
+  display:flex;
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
   padding: 2rem 2rem;
