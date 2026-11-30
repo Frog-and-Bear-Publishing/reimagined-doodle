@@ -15,8 +15,6 @@ body {
   
 }
 
-
-
 .rubik-bubbles-regular {
   font-family: "Rubik Bubbles", system-ui;
   font-weight: 400;
@@ -31,7 +29,6 @@ main {
   font-family: "Rubik Bubbles", system-ui;
   font-weight: 400;
   display: flex;
-  
   align-items: center;
   /*overflow-y: auto;*/
 }
@@ -55,12 +52,11 @@ main {
   background-color: rgb(164, 99, 214);
   border-radius: 20px;
   padding: 1rem 1rem;
-  box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
+  box-shadow: 0 0 1rem 1rem rgb(190, 120, 200);
   flex: 1;
   flex-direction: column;
   order:0;
   align-items:center;
-  text-align: center;
   text-align: center;
 }
 .container-box-2 {
@@ -74,7 +70,6 @@ main {
   order:0;
   align-items:center;
   text-align: center;
-  text-align: center;
 }
 .container-box-3 {
   display:flex;
@@ -86,7 +81,6 @@ main {
   flex-direction: column;
   order:0;
   align-items:center;
-  text-align: center;
   text-align: center;
 }
 
@@ -110,11 +104,10 @@ main {
 }
 
 
-
 footer {
   padding-bottom: 1em;
-  /*flex-shrink: 0;*/
-  flex: auto;
+  flex-shrink: 0;
+  
   width: 100%;
   display: flex;
   flex-direction: column;
