@@ -422,11 +422,11 @@ header {
   }
   
   .header-links a {
-    font-size: 1rem;
+    font-size: 1.25rem;
   }
 
   .subheader-links a {
-    font-size: 1rem;
+    font-size: 1.25rem;
   }
 
   .l2 {
@@ -524,11 +524,11 @@ header {
   }
 
   .header-links a {
-    font-size: .8rem;
+    font-size: 1rem;
   }
 
   .subheader-links a {
-    font-size: .8rem;
+    font-size: 1rem;
   }
 
   .l2 {
@@ -575,11 +575,11 @@ header {
   }
 
   .header-links a {
-    font-size: .6rem;
+    font-size: .9rem;
   }
 
   .subheader-links a {
-    font-size: .6rem;
+    font-size: .9rem;
   }
 
   .l2 {
