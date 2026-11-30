@@ -46,7 +46,7 @@ main {
   align-items: center;
   flex:1;
   order:0;
-  flex-wrap:wrap;
+  
   
 }
 
@@ -57,7 +57,7 @@ main {
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
   flex: 1;
-  flex-wrap:wrap;
+  flex-direction: column;
   order:0;
   align-items:center;
   text-align: center;
@@ -66,6 +66,7 @@ main {
 
 .item {
   display:flex;
+  flex-direction: column;
   text-align: center;
   place-items: center;
   flex: 1;
