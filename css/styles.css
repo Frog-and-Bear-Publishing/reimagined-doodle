@@ -226,7 +226,7 @@ header {
   /*display: inline-block !important;*/
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
-  padding: 1rem 1rem;
+  padding: 2rem 2rem;
   font-size: 1.9rem;
   color: rgb(205, 25, 79);
   background-color: rgba(14, 232, 200, 0.8);
@@ -260,11 +260,11 @@ header {
   display: inline-block !important;
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
-  padding: 1rem 1rem;
+  padding: 2rem 2rem;
   font-size: 1.9rem;
   color: rgb(8, 91, 84);
   background-color: rgba(14, 232, 200, 0.8);
-  border-radius: 2.5rem;
+  border-radius: 1.5rem;
 }
 
 .subheader-links a:hover {
