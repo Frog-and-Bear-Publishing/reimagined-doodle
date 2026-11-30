@@ -59,7 +59,7 @@ main {
 .item {
   text-align: center;
   place-items: center;
-  flex: 1;
+  flex: auto;
 }
 
 .container-vert {
