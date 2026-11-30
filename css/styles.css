@@ -141,7 +141,7 @@ header {
   display: flex;
   flex-direction:column;
   flex-grow:0;
-  padding:1em 0 0 0;
+  padding:1em 0 1em 0;
 }
 #header-placeholder {
  /* margin-top: auto;*/
