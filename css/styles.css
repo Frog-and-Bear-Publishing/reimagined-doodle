@@ -65,7 +65,7 @@ main {
   display:flex;
   text-align: center;
   place-items: center;
-  flex: auto;
+  flex: 1;
   order:0;
   align-items:center;
 }
@@ -73,7 +73,7 @@ main {
 .container-vert {
   display: flex;
   flex-direction: column;
-
+  flex:1;
   justify-content: space-evenly;
 
 }
