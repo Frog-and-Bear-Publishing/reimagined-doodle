@@ -272,7 +272,7 @@ header {
     width: 270px;
     height: 160px;
     overflow: hidden;
-    background-color: #cdcdcd;
+    /*background-color: #cdcdcd;*/
 }
 
 .carousel-item {
@@ -281,7 +281,7 @@ header {
     left: 100%;
     width: 100%;
     height: 100%;
-    transition: left 0.3s ease-out;
+    transition: left 1s ease-out;
 }
 
 .carousel-item.active {
