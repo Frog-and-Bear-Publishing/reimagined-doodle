@@ -145,6 +145,8 @@ header {
 .site-header {
 
   background: linear-gradient(to bottom, url('../images/banner.png') 100%, transparent 100%);
+  background-image: url('../images/banner.png');
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: 140%;
