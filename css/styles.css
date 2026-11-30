@@ -296,7 +296,7 @@ header {
     left: 100%;
     width: 100%;
     height: 100%;
-    transition: left .5s ease-out;
+    transition: left .5s ease-in-out;
 }
 
 .carousel-item.active {
