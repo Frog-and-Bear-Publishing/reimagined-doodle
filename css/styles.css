@@ -45,6 +45,7 @@ main {
   padding: 0 30px 0 30px;
   align-items: center;
   flex:1;
+  order:0;
 }
 
 .container-box {
@@ -55,6 +56,7 @@ main {
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
   flex: 1;
   flex-wrap:wrap;
+  order:0;
 }
 
 .item {
@@ -62,6 +64,7 @@ main {
   text-align: center;
   place-items: center;
   flex: auto;
+  order:0;
 }
 
 .container-vert {
@@ -475,7 +478,7 @@ header {
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
 .container-box {
-  order:1;
+  order:-1;
 }
   .container {
 
