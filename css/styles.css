@@ -223,7 +223,7 @@ header {
 }
 
 .header-links a {
-  display: inline-block !important;
+  /*display: inline-block !important;*/
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
   padding: 1rem 1rem;
