@@ -166,20 +166,7 @@ header {
   justify-content: center;
 }
 
-.luminance {
-  width: 500px;
-  height: auto;
-  background-color: rgba(205, 25, 79, .5);
-}
 
-.luminance img {
-  mask-image: url("../images/frogandbearpublishing_nobg.png"),
-    linear-gradient(to right, rgba(205, 25, 79, 1), rgba(205, 25, 79, 1));
-  mask-composite: subtract;
-  mask-mode: alpha;
-  width: 500px;
-  height: 261.25px;
-}
 
 .l2 {
   mask-image: url("../images/frogandbearpublishing_nobg.png");
@@ -197,16 +184,7 @@ header {
 
 }
 
-.mask1 {
-  -webkit-mask-image: url(../images/frogandbearpublishing_nobg.png);
-  mask-image: url(../images/frogandbearpublishing_nobg.png);
-  mask-repeat: no-repeat;
-  mask-position: center;
-  mask-size: 100%;
-  width: 320px;
-  height: 180px;
-  background-color: rgb(205, 25, 79);
-}
+
 
 .header-logo a:hover {
   color: rgb(87, 14, 65);
@@ -223,7 +201,7 @@ header {
 .header-links {
   display: flex;
   justify-content: center;
-  /*padding: 2rem 3rem;*/
+  padding: 2rem 3rem;
   flex-wrap: wrap;
 }
 
@@ -232,7 +210,7 @@ header {
   display:flex;
   text-decoration: none;
   font-family: "Rubik Bubbles", system-ui;
-  padding: 2rem 2rem;
+  padding: 1rem 1rem;
   font-size: 1.9rem;
   color: rgb(205, 25, 79);
   background-color: rgba(14, 232, 200, 0.8);
