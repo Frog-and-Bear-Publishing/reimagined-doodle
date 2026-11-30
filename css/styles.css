@@ -52,7 +52,7 @@ main {
   background-color: rgb(164, 99, 214);
   border-radius: 20px;
   padding: 1rem 1rem;
-  box-shadow: 0 0 1rem 1rem rgb(190, 120, 200);
+  box-shadow: 0 0 1rem 1rem rgb(195, 120, 200);
   flex: 1;
   flex-direction: column;
   order:0;
@@ -73,7 +73,7 @@ main {
 }
 .container-box-3 {
   display:flex;
-  background-color: rgb(99, 162, 214);
+  background-color: rgb(99, 172, 214);
   border-radius: 20px;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
