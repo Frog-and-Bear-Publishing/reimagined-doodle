@@ -504,3 +504,106 @@ header {
     flex: auto;
   }
 }
+
+@media only screen and (max-width: 450px) {
+
+  .site-header {
+
+    background: linear-gradient(to bottom, transparent 50%), url('../images/banner.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 80%;
+    background-position: -200px -300px;
+    text-align: center;
+    min-height: calc(100vh/3);
+
+  }
+
+  .header-links a {
+    font-size: .8rem;
+  }
+
+  .subheader-links a {
+    font-size: .8rem;
+  }
+
+  .l2 {
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vw*1.78*2/9);
+    height: calc(100vw*2/9);
+
+    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
+  }
+.container-box {
+  order:-1;
+}
+  .container {
+
+    flex-direction: column;
+  }
+
+  header,
+  main,
+  footer {
+    flex: auto;
+  }
+}
+
+@media only screen and (max-width: 300px) {
+
+  .site-header {
+
+    background: linear-gradient(to bottom, transparent 50%), url('../images/banner.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 80%;
+    background-position: -200px -300px;
+    text-align: center;
+    min-height: calc(100vh/3);
+
+  }
+
+  .header-links a {
+    font-size: .6rem;
+  }
+
+  .subheader-links a {
+    font-size: .6rem;
+  }
+
+  .l2 {
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vw*1.78*2/9);
+    height: calc(100vw*2/9);
+
+    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
+  }
+.container-box {
+  order:-1;
+}
+  .container {
+
+    flex-direction: column;
+  }
+
+  header,
+  main,
+  footer {
+    flex: auto;
+  }
+}
+
