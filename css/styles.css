@@ -58,6 +58,7 @@ main {
   flex-wrap:wrap;
   order:0;
   align-items:center;
+  text-align: center;
 }
 
 .item {
