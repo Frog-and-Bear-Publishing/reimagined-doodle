@@ -203,7 +203,9 @@ header {
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-size: 140%;
-  background-position: -400px -800px;
+  background-position: center;
+  background-position: center;
+  background-size: cover;
   text-align: center;
   padding: 1rem 0 ;
   gap: 1em;
@@ -366,7 +368,9 @@ header {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 120%;
-    background-position: cover;
+    background-position: center;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
   }
@@ -390,7 +394,9 @@ header {
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 120%;
-    background-position: cover;
+    background-position: center; 
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
   }
@@ -414,6 +420,8 @@ header {
     background-attachment: fixed;
     background-size: 120%;
     background-position: cover;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
@@ -447,6 +455,8 @@ header {
     background-attachment: fixed;
     background-size: 140%;
     background-position: cover;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
@@ -499,6 +509,8 @@ header {
     background-attachment: fixed;
     background-size: 150%;
     background-position: cover;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
@@ -558,6 +570,8 @@ header {
     background-attachment: fixed;
     background-size: 180%;
     background-position: cover;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
@@ -617,6 +631,8 @@ header {
     background-attachment: fixed;
     background-size: 80%;
     background-position: cover;
+    background-position: center;
+  background-size: cover;
     text-align: center;
     min-height: calc(100vh/3);
 
