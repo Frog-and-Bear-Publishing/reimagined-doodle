@@ -57,7 +57,7 @@ main {
   flex:1;
   order:0;
   flex-wrap:wrap;
-  
+  font-size:1;
 }
 
 .container-box-1 {
