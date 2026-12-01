@@ -59,6 +59,9 @@ main {
   flex-wrap:wrap;
   font-size:1;
 }
+.container-list h1 {
+  font-size:1.25rem;
+}
 
 .container-box-1 {
   display:flex;
