@@ -50,7 +50,7 @@ main {
 .container-box-1 {
   display:flex;
   background-color: rgb(164, 99, 214);
-  border-radius: 20px;
+  border-radius: 1.25rem;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(195, 120, 200);
   flex: 1;
@@ -62,7 +62,7 @@ main {
 .container-box-2 {
   display:flex;
   background-color: rgb(125, 219, 127);
-  border-radius: 20px;
+  border-radius: 1.25rem;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
   flex: 1;
@@ -74,7 +74,7 @@ main {
 .container-box-3 {
   display:flex;
   background-color: rgb(99, 172, 214);
-  border-radius: 20px;
+  border-radius: 1.25rem;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
   flex: 1;
@@ -515,8 +515,16 @@ header {
 
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
-.container-box {
+.container-box-1 {
   order:-1;
+  font-size:1rem;
+}
+  .container-box-2{
+  order:-1;
+  font-size:1rem;
+}.container-box-3 {
+  order:-1;
+  font-size:1rem;
 }
   .container {
 
@@ -566,8 +574,16 @@ header {
 
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
-.container-box {
+.container-box-1 {
   order:-1;
+  font-size:1rem;
+}
+  .container-box-2{
+  order:-1;
+  font-size:1rem;
+}.container-box-3 {
+  order:-1;
+  font-size:1rem;
 }
   .container {
 
@@ -617,9 +633,18 @@ header {
 
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
-.container-box {
+.container-box-1 {
   order:-1;
+  font-size:1rem;
 }
+  .container-box-2{
+  order:-1;
+  font-size:1rem;
+}.container-box-3 {
+  order:-1;
+  font-size:1rem;
+}
+  
   .container {
 
     flex-direction: column;
