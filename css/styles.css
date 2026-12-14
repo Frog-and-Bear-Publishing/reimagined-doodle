@@ -207,7 +207,7 @@ header {
   background-attachment: fixed;
   background-size: 140%;
   background-position: center;
-  
+  mask-position: 50px -200px;
   background-size: cover;
   background-position: center;
   text-align: center;
