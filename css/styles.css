@@ -38,7 +38,7 @@ main {
 }
 spacer{
   flex-grow:1;
-  background-color: aquamarine;
+  background-color: red;
 }
 
 script{
@@ -53,7 +53,7 @@ script{
   width: 100%;
   gap: 3rem;
   padding: 0 2rem 0 2rem;
-  align-items: center;
+  align-items: flex-start;
   flex:1;
   order:0;
   
