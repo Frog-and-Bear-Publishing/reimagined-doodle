@@ -701,6 +701,10 @@ header {
 
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
+  body{
+    background-image: linear-gradient(rgb(0, 0, 0) , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+
+  }
 .container-box-1 {
   order:-1;
   font-size:1rem;
