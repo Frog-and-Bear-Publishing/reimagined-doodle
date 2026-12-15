@@ -199,6 +199,7 @@ header {
   flex-grow:0;
   padding:1em 0 1em 0;
   gap: 1em 1em;
+  flex-shrink:0;
 }
 #header-placeholder {
  /* margin-top: auto;*/
