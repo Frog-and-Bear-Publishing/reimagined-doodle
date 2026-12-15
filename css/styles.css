@@ -525,11 +525,7 @@ header {
     flex-direction: column;
   }
 
-  header,
-  main,
-  footer {
-    flex: auto;
-  }
+  
 }
 
 
@@ -588,11 +584,7 @@ header {
     flex-direction: column;
   }
 
-  header,
-  main,
-  footer {
-    flex: auto;
-  }
+  
 }
 
 @media only screen and (max-width: 450px) {
@@ -650,11 +642,7 @@ header {
   }
 
 
-  header,
-  main,
-  footer {
-    flex: auto;
-  }
+  
 }
 
 @media only screen and (max-width: 300px) {
@@ -716,10 +704,6 @@ textarea {
   height: 150px;
 }
 
-  header,
-  main,
-  footer {
-    flex: auto;
-  }
+  
 }
 
