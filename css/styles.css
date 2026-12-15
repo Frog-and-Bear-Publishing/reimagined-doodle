@@ -135,7 +135,7 @@ spacer{
 }
 
 textarea {
-  width:calc(100vw*2/3);
+  width:calc(100vw*3/5);
   height: 150px;
 }
 
@@ -639,6 +639,10 @@ header {
 
     flex-direction: column;
   }
+textarea {
+  width:calc(100vw*2/3);
+  height: 150px;
+}
 
   header,
   main,
@@ -701,6 +705,10 @@ header {
 
     flex-direction: column;
   }
+textarea {
+  width:calc(100vw*2/3);
+  height: 150px;
+}
 
   header,
   main,
