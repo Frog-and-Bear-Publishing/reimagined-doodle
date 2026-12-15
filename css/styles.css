@@ -34,16 +34,16 @@ main {
 }
 spacer{
   flex-grow:1;
-  display: flex;
   
-background-color: aquamarine
+  
+background-color: red;
 }
 
 script{
   flex-grow:0;
-  display: flex;
   
-background-color: aquamarine
+  
+background-color: aquamarine;
 }
 .container {
   display: flex;
