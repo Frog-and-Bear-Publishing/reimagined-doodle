@@ -23,7 +23,7 @@ body {
 
 main {
   margin:0;
-  flex-grow: 1;
+  flex-grow: 0;
   font-size: 1.2rem;
   padding: 2rem 2rem;
   font-family: "Rubik Bubbles", system-ui;
@@ -32,7 +32,9 @@ main {
   align-items: center;
   /*overflow-y: auto;*/
 }
-
+spacer{
+  flex-grow:1;
+}
 
 .container {
   display: flex;
