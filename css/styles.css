@@ -102,7 +102,7 @@ main {
 
 .container-box-4 {
   display:flex;
-  
+  width: 100%;
   border-radius: 1.25rem;
   padding: 1rem 1rem;
   box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
