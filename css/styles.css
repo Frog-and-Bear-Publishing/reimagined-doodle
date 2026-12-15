@@ -35,6 +35,8 @@ main {
 spacer{
   flex-grow:1;
   display: flex;
+  
+background-color: aquamarine
 }
 
 .container {
