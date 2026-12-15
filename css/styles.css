@@ -25,7 +25,7 @@ background: linear-gradient(to bottom, url('../images/banner.png') 100%, transpa
 body {
   font-family: "Rubik Bubbles", sans-serif;
   margin: 0;
-  background-color: aquamarine;
+  
   background-image: linear-gradient(rgb(72, 255, 177) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
   display: flex;
   flex-direction: column;
@@ -437,6 +437,11 @@ header {
     height: calc(100vh*2/9);
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
   }
+
+  body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+
+  }
 }
 
 @media screen and (max-width: 1440px) {
@@ -461,6 +466,10 @@ header {
     width: calc(100vh*1.78*2/9);
     height: calc(100vh*2/9);
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
+  }
+  body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+
   }
 }
 
@@ -493,6 +502,10 @@ header {
     height: calc(100vh*2/9);
 
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
+  }
+  body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+
   }
 }
 
@@ -544,7 +557,10 @@ header {
 
     flex-direction: column;
   }
+body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
 
+  }
   
 }
 
@@ -604,7 +620,10 @@ header {
     flex-direction: column;
   }
 
-  
+  body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+
+  }
 }
 
 @media only screen and (max-width: 450px) {
@@ -660,7 +679,10 @@ header {
     flex-direction: column;
   }
 
+body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
 
+  }
   
 }
 
@@ -701,10 +723,7 @@ header {
 
     mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
-  body{
-    background-image: linear-gradient(rgb(0, 0, 0) , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-
-  }
+  
 .container-box-1 {
   order:-1;
   font-size:1rem;
@@ -725,7 +744,10 @@ textarea {
   width:calc(100vw*2/3);
   height: 150px;
 }
+body{
+    background-image: linear-gradient(transparent , rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
 
+  }
   
 }
 
