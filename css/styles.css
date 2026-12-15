@@ -596,8 +596,7 @@ header {
 
   .site-header {
 
-    background: linear-gradient(to bottom, transparent 50%), url('../images/banner.png');
-    background-repeat: no-repeat;
+        background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 180%;
     background-position: cover;
@@ -654,8 +653,7 @@ header {
 
   .site-header {
 
-    background: linear-gradient(to bottom, transparent 50%), url('../images/banner.png');
-    background-repeat: no-repeat;
+        background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: 80%;
     background-position: cover;
