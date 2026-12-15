@@ -131,7 +131,10 @@ main {
   text-align: center;
 
 }
-
+textarea {
+  
+  height: 150px;
+}
 
 footer {
   padding-bottom: 1em;
