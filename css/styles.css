@@ -649,18 +649,7 @@ body{
   }
 
   .l2 {
-    mask-image: url("../images/frogandbear_nobg.png");
-    background: rgb(205, 25, 79);
-    mask-mode: alpha;
-    width: 300px;
-    height: 156.75px;
-
-    mask-size: 300px 156.75px;
-
-    width: calc(100vw*1.78*2/9);
-    height: calc(100vw*2/9);
-
-    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
+    
   }
 .container-box-1 {
   order:-1;
@@ -709,19 +698,7 @@ body{
   }
 
   .l2 {
-    mask-image: url("../images/frogandbear_nobg.png");
-    background: rgb(205, 25, 79);
-    mask-mode: alpha;
-    width: 300px;
-    height: 156.75px;
-
-    mask-size: 300px 156.75px;
-
-    width: calc(100vw*1.78*2/9);
-    height: calc(100vw*2/9);
-
-    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
-  }
+      }
   
 .container-box-1 {
   order:-1;
