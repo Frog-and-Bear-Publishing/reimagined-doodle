@@ -100,6 +100,19 @@ main {
   text-align: center;
 }
 
+.container-box-4 {
+  display:flex;
+  
+  border-radius: 1.25rem;
+  padding: 1rem 1rem;
+  box-shadow: 0 0 1rem 1rem rgb(190, 130, 234);
+  flex: 1;
+  flex-direction: column;
+  order:0;
+  align-items:center;
+  text-align: center;
+}
+
 .item {
   display:flex;
   flex-direction: column;
