@@ -428,8 +428,8 @@ header {
     mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
   }
 body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-  }
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*3/9), rgb(72, 255, 177) calc(100vh*3/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 70%);
+height: auto;
 }
 
 @media screen and (max-width: 1440px) {
@@ -443,8 +443,8 @@ body{
     
   }
   body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-  }
+background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
+height: auto;  }
 }
 
 @media screen and (max-width: 1080px) {
@@ -455,8 +455,8 @@ body{
     
   }
   body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-  }
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
+height: auto;
 }
 
 
@@ -483,8 +483,8 @@ body{
     flex-direction: column;
   }
 body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
+height: auto;
   }
   
 }
@@ -528,8 +528,8 @@ body{
   }
 
   body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9) , rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
-
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
+height: auto;
   }
 }
 
@@ -565,7 +565,7 @@ body{
   }
 
 body{
-    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
 height: auto;
   }
   
@@ -607,7 +607,7 @@ textarea {
   height: 150px;
 }
 body{
-    background-image: linear-gradient(transparent 0%, rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 40%, rgb(72, 255, 177) 70%);
 height: auto;
   }
   
