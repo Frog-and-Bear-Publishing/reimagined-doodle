@@ -5,20 +5,20 @@ html{
   width: 100%;
   height: 100%;
   min-width: 100%;
-  min-height: 100vh;
+  min-height: 100%;
 
 background: linear-gradient(to bottom, url('../images/banner.png') 100%, transparent 100%);
   background: url('../images/banner.png');
   /*mask-image: linear-gradient(to bottom, rgba(0,0,0,1), rgba(0,0,0,0));*/
   background-image: 
     linear-gradient(rgba(0, 0, 0, 0), rgba(72, 255, 177, 0.5)), url('../images/banner.png');
-  background-repeat: no-repeat;
+  background-repeat: repeat;
   
   
   background-position: center;
   background-size: 220% auto;
   background-position: calc(50%) calc(50% - calc(100vh*2/9));
-  
+  background-attachment:fixed;
 }
 
 body {
@@ -29,7 +29,7 @@ body {
   flex-direction: column;
   font-size: 2rem;
   width: 100%;
- 
+ height:100%;
   justify-content:space-between;
 
   
@@ -71,9 +71,10 @@ script{
   flex-direction: row;
   width: 100%;
   gap: 3rem;
-  margin: 2em 0;
+  margin: 3em 0;
   padding: 0 2rem 0 2rem;
-  align-items: center;
+  justify-content: center;
+  align-items: flex-start;
   flex:1;
   order:0;
   
@@ -238,7 +239,7 @@ padding: 10px;
 header {
   flex: auto;
   width: 100%;
-  min-height: calc(100vh/3);
+  min-height: calc(100dvh*2/9);
   display: flex;
   flex-direction:column;
   flex-grow:0;
@@ -424,17 +425,59 @@ header {
 
 
 @media screen and (max-width: 1920px) {
+    .site-header {
 
+  
+    min-height: calc(100vh/3);
+  }
+  .l2 {
+    mask-image: url("../images/frogandbearpublishing_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: calc(100vh*1.78*2/9);
+    height: calc(100vh*2/9);
+    mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
+  }
 }
 
 @media screen and (max-width: 1440px) {
 
 
+    .site-header { 
+    min-height: calc(100vh/3);
+  }
+
+  .l2 {
+    mask-image: url("../images/frogandbearpublishing_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: calc(100vh*1.78*2/9);
+    height: calc(100vh*2/9);
+    mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
+  }
 }
 
 @media screen and (max-width: 1080px) {
+  .site-header {
 
-  
+ 
+    min-height: calc(100vh/3);
+
+  }
+   .l2 {
+    mask-image: url("../images/frogandbearpublishing_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 400px;
+    height: 209px;
+
+    mask-size: 400px 209px;
+
+    width: calc(100vh*1.78*2/9);
+    height: calc(100vh*2/9);
+
+    mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
+  }
 }
 
 
@@ -452,28 +495,37 @@ header {
     font-size: 1.6rem;
   }
 
-  .l2 {
-    
+    .l2 {
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vh*1.78*2/9);
+    height: calc(100vh*2/9);
+
+    mask-size: calc(100vh*1.78*2/9) calc(100vh*2/9);
   }
 
   .container {
 
     flex-direction: column;
+    justify-content: flex-start;
+  align-items: center;
   }
 
-  
+   h1{
+   font-size:2em;
+ }
 }
 
 
 
 @media only screen and (max-width: 620px) {
 
-  .site-header {
-
-    
-    
-    
-  }
 
   .header-links a {
     font-size: 1.4rem;
@@ -484,7 +536,18 @@ header {
   }
 
   .l2 {
-    
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vw*1.78*2/9);
+    height: calc(100vw*2/9);
+
+    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
 .container-box-1 {
   order:-1;
@@ -500,7 +563,12 @@ header {
   .container {
 
     flex-direction: column;
+    justify-content: flex-start;
+  align-items: center;
   }
+   h1{
+   font-size:1.75em;
+ }
 
 }
 
@@ -516,30 +584,50 @@ header {
     font-size: 1.2rem;
   }
 
-  .l2 {
-    
+   .l2 {
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vw*1.78*2/9);
+    height: calc(100vw*2/9);
+
+    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
   }
 .container-box-1 {
   order:-1;
-  font-size:1rem;
+  font-size:.9rem;
 }
   .container-box-2{
   order:-1;
-  font-size:1rem;
+  font-size:.9rem;
 }.container-box-3 {
   order:-1;
-  font-size:1rem;
+  font-size:.9rem;
+}
+  .container-box-4 {
+  order:-1;
+  font-size:.9rem;
 }
   .container {
 
     flex-direction: column;
+    justify-content: flex-start;
+  align-items: center;
+    font-size:.9rem;
   }
 
-
+ h1{
+   font-size:1.5em;
+ }
   
 }
 
-@media only screen and (max-width: 300px) {
+@media only screen and (max-width: 350px) {
 
   
 
@@ -552,29 +640,50 @@ header {
   }
 
   .l2 {
-      }
+    mask-image: url("../images/frogandbear_nobg.png");
+    background: rgb(205, 25, 79);
+    mask-mode: alpha;
+    width: 300px;
+    height: 156.75px;
+
+    mask-size: 300px 156.75px;
+
+    width: calc(100vw*1.78*2/9);
+    height: calc(100vw*2/9);
+
+    mask-size: calc(100vw*1.78*2/9) calc(100vw*2/9);
+  }
   
 .container-box-1 {
   order:-1;
-  font-size:1rem;
+  font-size:.8em;
 }
   .container-box-2{
   order:-1;
-  font-size:1rem;
+  font-size:.8em;
 }.container-box-3 {
   order:-1;
-  font-size:1rem;
+  font-size:.8em;
+}
+  .container-box-4 {
+  order:-1;
+  font-size:.8em;
 }
   
   .container {
 
     flex-direction: column;
+    justify-content: flex-start;
+  align-items: center;
+    font-size:.8rem;
   }
 textarea {
   width:calc(100vw*2/3);
   height: 150px;
 }
-
+ h1{
+   font-size:1.2em;
+ }
   
 }
 
