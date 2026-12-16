@@ -565,7 +565,7 @@ body{
   }
 
 body{
-    background-image: linear-gradient(transparent , transparent calc(100vw*.9*2/9), rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+    background-image: linear-gradient(transparent , transparent calc(100vh*.9*2/9), rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
 height: auto;
   }
   
@@ -607,7 +607,7 @@ textarea {
   height: 150px;
 }
 body{
-    background-image: linear-gradient(transparent 0%, rgb(72, 255, 177) calc(100vw*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
+    background-image: linear-gradient(transparent 0%, rgb(72, 255, 177) calc(100vh*2/9), rgb(14, 232, 200) 45%, rgb(72, 255, 177) 80%);
 height: auto;
   }
   
