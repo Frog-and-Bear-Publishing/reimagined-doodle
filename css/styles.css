@@ -78,7 +78,7 @@ script{
   flex:1;
   order:0;
   
-  
+  overflow-wrap: break-word;
 }
 
 .container-list {
@@ -108,6 +108,7 @@ script{
   order:0;
   align-items:center;
   text-align: center;
+  overflow-wrap: break-word;
 }
 .container-box-2 {
   display:flex;
@@ -120,6 +121,7 @@ script{
   order:0;
   align-items:center;
   text-align: center;
+  overflow-wrap: break-word;
 }
 .container-box-3 {
   display:flex;
@@ -132,6 +134,7 @@ script{
   order:0;
   align-items:center;
   text-align: center;
+  overflow-wrap: break-word;
 }
 
 .container-box-4 {
@@ -145,6 +148,7 @@ script{
   order:0;
   align-items:center;
   text-align: left;
+  overflow-wrap: break-word;
   
 }
 .container-box-4 p {
@@ -159,6 +163,7 @@ script{
   flex: 1;
   order:0;
   align-items:center;
+  overflow-wrap: break-word;
 }
 
 .container-vert {
