@@ -166,6 +166,11 @@ script{
   overflow-wrap: break-word;
 }
 
+.item p {
+  max-width:calc(100vw*2/5);
+  
+}
+
 .container-vert {
   display: flex;
   flex-direction: column;
@@ -181,7 +186,7 @@ textarea {
    margin:0px 0 0px 0;
 }
 input {
-  width:calc(100vw*2/5);
+  max-width:calc(100vw*2/5);
   margin:0px 0 20px 0;
 }
 footer {
